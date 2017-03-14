@@ -11,10 +11,12 @@ To install on **linux** (Ubuntu) run the follow commands:
     sudo apt-get install ethereum
 
 **Mac**: Install [brew](http://brew.sh/) and make sure it's updated.
+
     brew update
     brew upgrade
 
 After you have that installed, load Ethereum
+
     brew tap ethereum/ethereum
     brew install ethereum
 
