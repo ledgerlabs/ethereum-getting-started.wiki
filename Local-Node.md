@@ -18,7 +18,7 @@ When you are ready to deploy your own custom blockchain, run the following comma
 
 (B) Instantiate and run the new network; the genesis command <code>--genesis customgenesis.json</code> only needs to run once for your private network:
 
-<code>geth --genesis customgenesis.json --datadir="~/test/" --networkid 23422 --rpc --rpccorsdomain="*" --rpcport="8545" --minerthreads="1" --mine --nodiscover --maxpeers=0 console</code>
+    geth --genesis customgenesis.json --datadir="~/test/" --networkid 23422 --rpc --rpccorsdomain="*" --rpcport="8545" --minerthreads="1" --mine --nodiscover --maxpeers=0 console
 
 There are a few things to note about the options here.
 
