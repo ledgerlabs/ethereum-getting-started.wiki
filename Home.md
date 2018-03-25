@@ -23,6 +23,7 @@ Each component has its own page, accessible via the sidebar on the right hand si
 ### Useful Links from Meetup
 #### March 18th, 2016
 * [Slock.it](https://slock.it/dao.html) just launched their DAO (decentralized autonomous organization) 
+* [Dapp Insight](https://dappinsight.com) submit your Dapp and get early traffic 
 * [Realtime solidity compiler](https://chriseth.github.io/browser-solidity/) 
 * [Solidity global variables](http://solidity.readthedocs.org/en/latest/miscellaneous.html?highlight=global%20variables#cheatsheet) 
 * Truffle: https://github.com/ConsenSys/truffle
