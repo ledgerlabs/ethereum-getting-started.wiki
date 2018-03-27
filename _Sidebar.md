@@ -11,3 +11,6 @@
 - [Token dApp](https://github.com/ledgerlabs/token)
 - [DAO - Decentralized Autonomous Organization](https://github.com/ledgerlabs/dao)
 - [Ballot dApp](https://github.com/ledgerlabs/ballot)
+
+### Submit your Dapp
+- [Dapp Insight](https://dappinsight.com)
